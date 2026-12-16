@@ -9,6 +9,7 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent
 app = Flask(__name__, template_folder='templates', static_folder='static')
+init_db()
 
 TARIFF       = 7.5
 CO2_PER_KWH  = 0.82
